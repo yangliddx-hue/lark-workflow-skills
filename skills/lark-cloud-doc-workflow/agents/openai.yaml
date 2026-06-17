@@ -1,0 +1,4 @@
+interface:
+  display_name: "Feishu Doc Workflow"
+  short_description: "Stable Feishu document search and fetch workflow"
+  default_prompt: "Use $feishu-doc-workflow to search and read the relevant Feishu document, then summarize it with links."
